@@ -1,0 +1,37 @@
+{
+  "business": "Towson Nails Studio",
+  "vertical": "beauty",
+  "category": "Nail salon",
+  "city": "Towson MD",
+  "slug": "towson-nails-studio",
+  "art_direction": "Charcoal + coral salon; modern friendly sans",
+  "theme_key": "charcoal-coral",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1C1816",
+    "paper": "#FAF8F6",
+    "accent": "#E86A5C",
+    "secondary": "#2F6B5A"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(443) 233-1576",
+    "address": "8600 Lasalle Rd Ste 150C, Towson MD 21286",
+    "email": "towsonnailsstudio@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
